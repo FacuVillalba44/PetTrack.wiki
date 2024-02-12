@@ -1,6 +1,8 @@
-## Sprint 1 - Implementación de los requisitos
+### Implementación de los requisitos 📅11/02/2024 - 17/02/2024
+***
+En este segundo sprint, nos enfocaremos en implementar las funcionalidades básicas del proyecto para avanzar en el desarrollo de la aplicación, además de aplicar las validaciones necesarias para garantizar un correcto funcionamiento de la misma. Durante este sprint, nos centraremos en las siguientes tareas clave:
 
-En este segundo, nos enfocaremos en implementar las funcionalidades básicas del proyecto para avanzar en el desarrollo de la aplicación, además de aplicar las validaciones necesarias para garantizar un correcto funcionamiento de la misma. Durante este sprint, nos centraremos en las siguientes tareas clave:
+***
 
   
 - [ ] Implementación de  scripts crear la base de datos.
