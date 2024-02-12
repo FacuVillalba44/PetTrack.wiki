@@ -18,9 +18,11 @@ En este primer sprint, nos enfocaremos en establecer las bases del proyecto y av
 
 - [ ] Definir los **requisitos funcionales y no funcionales** necesarios para la aplicación.
 
-- [ ] Plantear las historias de usuarios derivadas de los requisitos en el ProductBaclog.
+- [ ] Plantear las historias de usuarios derivadas de los requisitos en el ProductBacklog.
  
-- [ ] Lograr crear los diseños de DER (Diagrama de Entidad Relación) y Modelo de datos lógico para la base de datos (Modelo Relacional).
+- [ ] Lograr crear los diseños de DER (Diagrama de Entidad Relación).
+
+- [ ] Lograr crear el Modelo de datos lógico para la base de datos (Modelo Relacional).
 
 - [ ] Lograr crear diseño de diagrama de clases UML: relaciones.
 
