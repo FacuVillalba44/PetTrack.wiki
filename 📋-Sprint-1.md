@@ -1,4 +1,4 @@
-### Implementación de los requisitos 📅11/02/2024 - 17/02/2024
+### Implementación de los requisitos 📅18/02/2024 - 24/02/2024
 ***
 En este segundo sprint, nos enfocaremos en implementar las funcionalidades básicas del proyecto para avanzar en el desarrollo de la aplicación, además de aplicar las validaciones necesarias para garantizar un correcto funcionamiento de la misma. Durante este sprint, nos centraremos en las siguientes tareas clave:
 
@@ -9,7 +9,7 @@ En este segundo sprint, nos enfocaremos en implementar las funcionalidades bási
 
 - [ ] Planificación e implementación de tres casos de prueba. 
  
-- [ ] Lograr implementar diseños en las Activitys: loggin, formulario de registro de usuario, menu principal.
+- [ ] Lograr implementar diseños en las Activitys: loggin, formulario de registro de usuario, menú principal.
 
 - [ ] Implementar validaciones en los registros de nuevos usuarios, mascotas, etc.
 
