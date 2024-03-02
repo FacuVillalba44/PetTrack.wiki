@@ -5,13 +5,13 @@ En este segundo sprint, nos enfocaremos en implementar las funcionalidades bási
 ***
 
   
-- [ ] Implementación de  scripts crear la base de datos.
+- [x] Implementación de  scripts crear la base de datos.
 
-- [ ] Planificación e implementación de tres casos de prueba. 
+- [x] Planificación e implementación de tres casos de prueba. 
  
 - [ ] Lograr implementar diseños en las Activitys: loggin, formulario de registro de usuario, menú principal.
 
-- [ ] Implementar validaciones en los registros de nuevos usuarios, mascotas, etc.
+- [x] Implementar validaciones en los registros de nuevos usuarios, mascotas, etc.
 
 - [ ] Revisión de diseño de la aplicación.
   
