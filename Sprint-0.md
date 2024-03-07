@@ -18,17 +18,17 @@ En este primer sprint, nos enfocaremos en establecer las bases del proyecto y av
 
 - [ ] Definir los **requisitos funcionales y no funcionales** necesarios para la aplicación.
 
-- [ ] Plantear las historias de usuarios derivadas de los requisitos en el ProductBacklog.
+- [x] Plantear las historias de usuarios derivadas de los requisitos en el ProductBacklog.
  
-- [ ] Lograr crear los diseños de DER (Diagrama de Entidad Relación).
+- [x] Lograr crear los diseños de DER (Diagrama de Entidad Relación).
 
-- [ ] Lograr crear el Modelo de datos lógico para la base de datos (Modelo Relacional).
+- [x] Lograr crear el Modelo de datos lógico para la base de datos (Modelo Relacional).
 
-- [ ] Lograr crear diseño de diagrama de clases UML: relaciones.
+- [x] Lograr crear diseño de diagrama de clases UML: relaciones.
 
-- [ ] Lograr crear el diseño de la interfaz de usuario inicial: Creación de los primeros bocetos y diseños de la interfaz de usuario de la aplicación, centrándonos en la usabilidad y la experiencia del usuario.
+- [x] Lograr crear el diseño de la interfaz de usuario inicial: Creación de los primeros bocetos y diseños de la interfaz de usuario de la aplicación, centrándonos en la usabilidad y la experiencia del usuario.
   
-- [ ] Lograr la Implementación del flujo de navegación básico: Creación de las principales pantallas y la estructura de navegación de la aplicación, estableciendo la base para las futuras funcionalidades.
+- [x] Lograr la Implementación del flujo de navegación básico: Creación de las principales pantallas y la estructura de navegación de la aplicación, estableciendo la base para las futuras funcionalidades.
 
   
 Al finalizar este sprint, esperamos tener una base sólida para continuar con el desarrollo de la aplicación en los próximos sprints.
