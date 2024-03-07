@@ -5,10 +5,10 @@ En este primer sprint, nos enfocaremos en realizar el crud de las tablas princip
 ***
 - [x] Implementacion crud de usuario
 
--[ ] Implementacion crud mmascota
+- [ ] Implementacion crud mmascota
 
--[ ] Implementacion del diseño de Activitys
+- [ ] Implementacion del diseño de Activitys
 
--[ ] 
+- [ ] Se realizan 
 
--[ ]
+- [ ]
