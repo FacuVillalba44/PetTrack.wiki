@@ -3,4 +3,4 @@
 
 En este primer sprint, nos enfocaremos en realizar el crud de las tablas principales del proyecto y finalizar el diseño de las activity
 ***
-- [x] 
+- [x] Se logra implementar el crud de usuario
