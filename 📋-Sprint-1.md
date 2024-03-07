@@ -9,7 +9,7 @@ En este segundo sprint, nos enfocaremos en implementar las funcionalidades bási
 
 - [x] Planificación e implementación de tres casos de prueba. 
  
-- [ ] Lograr implementar diseños en las Activitys: loggin, formulario de registro de usuario, menú principal.
+- [x] Lograr implementar diseños en las Activitys: loggin, formulario de registro de usuario, menú principal.
 
 - [x] Implementar validaciones en los registros de nuevos usuarios, mascotas, etc.
 
