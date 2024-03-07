@@ -14,7 +14,7 @@ En este primer sprint, nos enfocaremos en establecer las bases del proyecto y av
 
 - [x] Lograr crear un drive donde se guarde toda la documentación y los recursos que sean necesarios para el proyecto.
 
-- [ ] Crear y actualizar la documentación IEEE830.
+- [x] Crear y actualizar la documentación IEEE830.
 
 - [ ] Definir los **requisitos funcionales y no funcionales** necesarios para la aplicación.
 
