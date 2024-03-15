@@ -3,16 +3,16 @@
 
 En este primer sprint, nos enfocaremos en realizar los ultimos detaller del proyecto. Se realizaran los casos de prueba para Testing y Ciberseguridad, y aquellas modificaciones necesarias para el correcto funcionamiento de la aplicacion
 ***
-- [ ] Se realizan los casos de prueba (tres). Referente a Testing
+- [x] Se realizan los casos de prueba (tres). Referente a Testing
 
-- [ ] Se realizan concenptos de Ciberseguridad
+- [x] Se realizan concenptos de Ciberseguridad
 
-- [ ] Se finalizan los crud necesarios 
+- [x] Se finalizan los crud necesarios 
 
-- [ ] Se actualiza el table Kanban
+- [x] Se actualiza el table Kanban
 
-- [ ] Se actualiza documentacion IEEE830
+- [x] Se actualiza documentacion IEEE830
 
-- [ ] Revision del funcionamiento de la aplicacion
+- [x] Revision del funcionamiento de la aplicacion
 
 - [ ] Se realiza el video explicativo
