@@ -16,7 +16,7 @@ En este primer sprint, nos enfocaremos en establecer las bases del proyecto y av
 
 - [x] Crear y actualizar la documentación IEEE830.
 
-- [ ] Definir los **requisitos funcionales y no funcionales** necesarios para la aplicación.
+- [x] Definir los **requisitos funcionales y no funcionales** necesarios para la aplicación.
 
 - [x] Plantear las historias de usuarios derivadas de los requisitos en el ProductBacklog.
  
