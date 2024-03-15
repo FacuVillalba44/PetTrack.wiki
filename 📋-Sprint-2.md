@@ -11,7 +11,7 @@ En este primer sprint, nos enfocaremos en realizar el crud de las tablas princip
 
 - [x] Implementacion del diseño de Activitys, se deben incluir imagenes o recursos relacionados al diseño
 
-- [ ] Se implementa accesibilidad web en alguna de las activitys (Ley Nro 26653)
+- [x] Se implementa accesibilidad web en alguna de las activitys (Ley Nro 26653)
 
 - [x] Actualiar documentacion IEEE830 de ser necesario
 
