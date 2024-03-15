@@ -13,13 +13,13 @@ En este segundo sprint, nos enfocaremos en implementar las funcionalidades bási
 
 - [x] Implementar validaciones en los registros de nuevos usuarios, mascotas, etc.
 
-- [ ] Revisión de diseño de la aplicación.
+- [x] Revisión de diseño de la aplicación.
   
-- [ ] Actualizar el documento IEEE830.
+- [x] Actualizar el documento IEEE830.
 
-- [ ] Mantener actualizado el tablero kanban del proyecto.
+- [x] Mantener actualizado el tablero kanban del proyecto.
 
-- [ ] Actualizar wiki del proyecto. 
+- [x] Actualizar wiki del proyecto. 
 
   
 Al finalizar este sprint, esperamos tener las funcionalidades básicas completas para continuar con el desarrollo de la aplicación en los próximos sprints.
